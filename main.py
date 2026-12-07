@@ -4,7 +4,6 @@ import os
 players = []
 allowed = []
 notAllowed = []
-picked = []
 notPicked = []
 
 
