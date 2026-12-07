@@ -1,4 +1,3 @@
-# Arman, Alina, Aram, Araks, Marin
 from random import randint
 import os
 
